@@ -1,4 +1,4 @@
-# Welcome to the RiskAndControl wiki!
+# RiskAndControl wiki
 ## About
 RiskAndControl is enables you to easily manage your corporate governance framework. The goal of RiskAndControl is make this as easy as possible, by leave complexity out where possible. RiskAndControl is made with information security management systems in mind, but can be used for all corporate governance frameworks.
 
